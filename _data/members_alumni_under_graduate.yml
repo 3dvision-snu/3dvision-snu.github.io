@@ -8,72 +8,60 @@
 #  education3:
 #  education4:
 
-
-- name: Jeonghwan Kim
-  page: https://jhkim.me/
-  photo: jeonghwan_kim.jpg
-  research_interests: 3D scene understanding, human-object interaction, robotics
-  email: whitealex95@snu.ac.kr
+- name: Jinwoo Seo
+  photo: jinwoo_seo.png
+  research_interests: vision-based robot manipulation
+  email: jinuseo21@gmail.com
   educations:
-    - B.S. Electrical and Computer Engineering, Seoul National University, 2020
-  status:
-    - M.S. student, Georgia Institute of Technology
+    - B.S. Electrical and Computer Engineering, Seoul National University, 2027 (expected)
   end:
-    - 2021.02
+    - 2026.07
 
-- name: Jaehyeok Bae
-  photo: jaehyeok_bae.jpg
-  research_interests: event-based computer vision
-  # info: B.S. expected 2022
-  email: wogur110@gmail.com
+- name: Seungyeon Woo
+  photo: seungyeon_woo.png
+  research_interests: 3D computer vision, robotics
+  email: yeon0857@snu.ac.kr
   educations:
-    - B.S. Electrical and Computer Engineering, Seoul National University, 2022 (expected)
-  status:
-    - B.S. student, Seoul National University
+    - B.S. Mechanical Engineering, Seoul National University, 2027 (expected)
   end:
-    - 2021.03
+    - 2026.02
 
-- name: Gangin Park
-  photo: gangin_park.png
-  research_interests: event-based computer vision
-  # info: B.S. expected 2022
-  email: ssonpull519@snu.ac.kr
-  educations:
-    - B.S. Electrical and Computer Engineering, Seoul National University, 2022 (expected)
-  status:
-    - B.S. student, Seoul National University
-  end:
-    - 2021.04
-
-- name: Inbum Park
-  photo: inbum_park.jpg
+- name: Hyunsoo Lee
+  photo: hyunsoo_lee.png
   research_interests: 3D computer vision
-  # info: B.S. expected 2022
-  email: inbum0215@snu.ac.kr
+  email: philip21@snu.ac.kr
   educations:
-    - B.S. Electrical and Computer Engineering, Seoul National University, 2023 (expected)
-  status:
-    - B.S. student, Seoul National University
+    - B.S. Electrical and Computer Engineering, Seoul National University, 2027 (expected)
   end:
-    - 2021.09
+    - 2025.12
 
-- name: Sangwon Park
-  photo: sangwon_park.jpg
-  research_interests: 3D computer vision, Visual navigation
-  email: paulmoguri@snu.ac.kr
-  educations:
-    - B.S. Electrical and Computer Engineering, Seoul National University, 2023 (expected)"
-  end:
-    - 2022.08
-
-- name: Hyeonwoo Kim
-  page: https://www.sshowbiz.xyz/
+- name: Jeongjun Kim
   photo:
-  research_interests:
-  email:
+  research_interests: 3D computer vision
+  email: kjj7930@snu.ac.kr
   educations:
+    - B.S. Electrical and Computer Engineering, Seoul National University, 2025 (Expected)
   end:
-    - 2022.12
+    - 2024.12
+
+- name: Seonghun Oh
+  photo: seunghun_oh.jpg
+  research_interests: 3D computer vision, computer graphics
+  email: rendell@yonsei.ac.kr
+  educations:
+    - B.S. Electrical and Electronic Engineering, Yonsei University, 2025 (Expected)
+  end:
+    - "2024.10"
+
+- name: Jaeah Lee
+  photo: jaeah_lee.jpg
+  research_interests: Implicit neural representation, 3D stylization
+  email: hayanz@snu.ac.kr
+  educations:
+    - B.S. Chemistry Education, Seoul National University, 2024 (Expected)
+    - B.S. Computer Science and Engineering, Seoul National University, 2024 (Expected)
+  end:
+    - 2024.01
 
 - name: Jiwon Jeong
   photo: jiwon_jeong.jpg
@@ -89,57 +77,69 @@
   end:
     - 2023.08
   
-- name: Jaeah Lee
-  photo: jaeah_lee.jpg
-  research_interests: Implicit neural representation, 3D stylization
-  email: hayanz@snu.ac.kr
-  educations:
-    - B.S. Chemistry Education, Seoul National University, 2024 (Expected)
-    - B.S. Computer Science and Engineering, Seoul National University, 2024 (Expected)
-  end:
-    - 2024.01
 
-- name: Seonghun Oh
-  photo: seunghun_oh.jpg
-  research_interests: 3D computer vision, computer graphics
-  email: rendell@yonsei.ac.kr
-  educations:
-    - B.S. Electrical and Electronic Engineering, Yonsei University, 2025 (Expected)
-  end:
-    - 2024.10
-
-- name: Jeongjun Kim
+- name: Hyeonwoo Kim
+  page: https://www.sshowbiz.xyz/
   photo:
+  research_interests:
+  email:
+  educations:
+  end:
+    - 2022.12
+
+- name: Sangwon Park
+  photo: sangwon_park.jpg
+  research_interests: 3D computer vision, Visual navigation
+  email: paulmoguri@snu.ac.kr
+  educations:
+    - B.S. Electrical and Computer Engineering, Seoul National University, 2023 (expected)
+  end:
+    - 2022.08
+
+- name: Inbum Park
+  photo: inbum_park.jpg
   research_interests: 3D computer vision
-  email: kjj7930@snu.ac.kr
+  # info: B.S. expected 2022
+  email: inbum0215@snu.ac.kr
   educations:
-    - B.S. Electrical and Computer Engineering, Seoul National University, 2025 (Expected)
+    - B.S. Electrical and Computer Engineering, Seoul National University, 2023 (expected)
+  status:
+    - B.S. student, Seoul National University
   end:
-    - 2024.12
+    - 2021.09
 
-- name: Hyunsoo Lee
-  photo: hyunsoo_lee.png
-  research_interests: 3D computer vision
-  email: philip21@snu.ac.kr
+- name: Gangin Park
+  photo: gangin_park.png
+  research_interests: event-based computer vision
+  # info: B.S. expected 2022
+  email: ssonpull519@snu.ac.kr
   educations:
-    - B.S. Electrical and Computer Engineering, Seoul National University, 2027 (expected)
+    - B.S. Electrical and Computer Engineering, Seoul National University, 2022 (expected)
+  status:
+    - B.S. student, Seoul National University
   end:
-    - 2025.12
+    - 2021.04
 
-- name: Seungyeon Woo
-  photo: seungyeon_woo.png
-  research_interests: 3D computer vision, robotics
-  email: yeon0857@snu.ac.kr
+- name: Jaehyeok Bae
+  photo: jaehyeok_bae.jpg
+  research_interests: event-based computer vision
+  # info: B.S. expected 2022
+  email: wogur110@gmail.com
   educations:
-    - B.S. Mechanical Engineering, Seoul National University, 2027 (expected)
+    - B.S. Electrical and Computer Engineering, Seoul National University, 2022 (expected)
+  status:
+    - B.S. student, Seoul National University
   end:
-    - 2026.02
+    - 2021.03
 
-- name: Jinwoo Seo
-  photo: jinwoo_seo.png
-  research_interests: vision-based robot manipulation
-  email: jinuseo21@gmail.com
+- name: Jeonghwan Kim
+  page: https://jhkim.me/
+  photo: jeonghwan_kim.jpg
+  research_interests: 3D scene understanding, human-object interaction, robotics
+  email: whitealex95@snu.ac.kr
   educations:
-    - B.S. Electrical and Computer Engineering, Seoul National University, 2027 (expected)
+    - B.S. Electrical and Computer Engineering, Seoul National University, 2020
+  status:
+    - M.S. student, Georgia Institute of Technology
   end:
-    - 2026.07
+    - 2021.02

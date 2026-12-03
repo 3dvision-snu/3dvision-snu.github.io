@@ -8,36 +8,19 @@
 #  education3:
 #  education4:
 
-- name: Kyungjin Lee
-  photo: kyungjin_lee.jpg
-  research_interests: edge computing, mobile 3D multimedia streaming
-  # info: Masters, 2020
-  email: kjlee@mwnl.snu.ac.kr
+- name: Cheongi Jeong
+  photo: cheongi_jeong.jpg
+  research_interests: human scene interaction
+  # info: B.S. expected 2021
+  email: cbda1100@gmail.com
   educations:
-    - M.S. Electrical and Computer Engineering, Seoul National University, 2020
-    - B.S. Electrical and Computer Engineering, Seoul National University, 2018
+    - B.S. Electrical and Computer Engineering, Seoul National University, 2021
   status:
-    - Ph.D. Student, Seoul National University
+    - Research Engineer, Samsung Research
   final_edu:
     - M.S.
   end:
-    - 2020.02
-
-- name: Hyeontae Son
-  photo: hyeontae_sohn.jpg
-  research_interests: 3D reconstruction
-  # info: Masters, started Sep 2019
-  email: sonhyuntae@snu.ac.kr
-  # page: "#"
-  educations:
-    - B.S. Electrical and Computer Engineering, Seoul National University, 2019
-  status:
-    - Research Engineer, Naver Labs
-  final_edu:
-    - M.S.
-  end:
-    - 2021.08
-
+    - 2023.02
 
 - name: Juhyeon Kim
   page: https://juhyeonkim.netlify.app/
@@ -56,21 +39,6 @@
   end:
     - 2022.06
 
-
-- name: Cheongi Jeong
-  photo: cheongi_jeong.jpg
-  research_interests: human scene interaction
-  # info: B.S. expected 2021
-  email: cbda1100@gmail.com
-  educations:
-    - B.S. Electrical and Computer Engineering, Seoul National University, 2021
-  status:
-    - Research Engineer, Samsung Research
-  final_edu:
-    - M.S.
-  end:
-    - 2023.02
-
 - name: Dongsu Zhang
   photo: dongsu_zhang.jpg
   research_interests: 3D shape generation
@@ -85,3 +53,33 @@
     - M.S.
   end:
     - 2022.02
+
+- name: Hyeontae Son
+  photo: hyeontae_sohn.jpg
+  research_interests: 3D reconstruction
+  # info: Masters, started Sep 2019
+  email: sonhyuntae@snu.ac.kr
+  # page: "#"
+  educations:
+    - B.S. Electrical and Computer Engineering, Seoul National University, 2019
+  status:
+    - Research Engineer, Naver Labs
+  final_edu:
+    - M.S.
+  end:
+    - 2021.08
+
+- name: Kyungjin Lee
+  photo: kyungjin_lee.jpg
+  research_interests: edge computing, mobile 3D multimedia streaming
+  # info: Masters, 2020
+  email: kjlee@mwnl.snu.ac.kr
+  educations:
+    - M.S. Electrical and Computer Engineering, Seoul National University, 2020
+    - B.S. Electrical and Computer Engineering, Seoul National University, 2018
+  status:
+    - Ph.D. Student, Seoul National University
+  final_edu:
+    - M.S.
+  end:
+    - 2020.02
